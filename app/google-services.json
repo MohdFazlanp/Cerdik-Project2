@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "528528524645",
+    "project_id": "cerdik-c2fa3",
+    "storage_bucket": "cerdik-c2fa3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:528528524645:android:6f19747707d31644168d8c",
+        "android_client_info": {
+          "package_name": "com.example.a193251_drnorizal_lab1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2klksmLIjE3unLyHrEoTc4e718X_5lfY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
